@@ -1,0 +1,30 @@
+{
+  "name": "paywall-kit",
+  "version": "0.1.0",
+  "description": "Drop-in x402 payment middleware for Express and Hono",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./hono": "./dist/hono.js",
+    "./client": "./dist/client.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "example": "tsx example/server.ts"
+  },
+  "keywords": ["x402", "paywall", "express", "hono", "usdc", "base", "micropayments"],
+  "license": "MIT",
+  "dependencies": {
+    "viem": "^2.16.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.7",
+    "express": "^4.19.2",
+    "hono": "^4.4.0",
+    "tsx": "^4.7.3",
+    "typescript": "^5.4.5"
+  }
+}

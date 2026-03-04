@@ -1,0 +1,4 @@
+PORT=3000
+RECEIVER_ADDRESS=0x_your_wallet_address
+X402_NETWORK=base-sepolia
+X402_FACILITATOR_URL=https://facilitator.x402.org
